@@ -84,3 +84,15 @@ void loop() {
 
   delay(300);
 }
+
+## 🚀 Featured Project
+
+### Smart Parking System
+- Arduino Uno-based automated parking system.
+- Uses an HC-SR04 ultrasonic sensor to detect vehicles.
+- SG90 servo motor controls the parking barrier.
+- Technologies: Arduino, Embedded C/C++, IoT.
+
+[View Project on GitHub](https://github.com/manassbhabad6-source/smart-parking-system)
+
+
